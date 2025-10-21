@@ -1,0 +1,8 @@
+ <RCC>
+    <qresource prefix="/images">
+        <file>Puissance4.png</file>
+        <file>drapeau_jaune.png</file>
+        <file>drapeau_rouge.png</file>
+        <file>drapeau_blanc.png</file>
+    </qresource>
+</RCC>
